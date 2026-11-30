@@ -3,3 +3,11 @@
 /icon_preview.png
 
 /target-msvc
+
+# Graft session cache
+graft/.cache/session/*.json
+graft/.cache/session/**/session.*.jsonl.zstd
+
+# Executables
+*.exe
+*.exe.manifest
